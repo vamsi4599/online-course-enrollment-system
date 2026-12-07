@@ -1,0 +1,50 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: #f4f4f4;
+}
+
+header {
+    background-color: #263b5e;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+header h1 {
+    margin: 0;
+}
+
+.container {
+    width: 85%;
+    margin: 25px auto;
+    background-color: white;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+h2, h3 {
+    color: #263b5e;
+}
+
+label {
+    font-weight: bold;
+}
+
+select {
+    padding: 8px;
+    margin: 10px;
+    border-radius: 4px;
+}
+
+#studentRecords, #courseDetails, #totalCount {
+    background-color: #f1f5fa;
+    padding: 12px;
+    margin: 10px 0;
+    border-radius: 5px;
+}
+
+.student {
+    padding: 8px;
+    border-bottom: 1px solid #ccc;
+}
