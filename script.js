@@ -43,16 +43,18 @@ function displayStudents() {
         studentRecords.innerHTML = "No student records found.";
     }
 
+    
     // Using map() to display JavaScript student names
-    const jsStudents = enrollments
+    const jsStudents = filteredStudents
         .filter(student => student.courseName === "JavaScript")
         .map(student => student.studentName);
 
     courseDetails.innerHTML =
-        "JavaScript Students: " + jsStudents.join(", ");
+        "JavaScript Students: " +
+        (jsStudents.length > 0 ? jsStudents.join(", ") : "None");
 
     // Using reduce() to count enrolled JavaScript students
-    const enrolledCount = enrollments.reduce((count, student) => {
+    const enrolledCount = filteredStudents.reduce((count, student) => {
         if (student.courseName === "JavaScript" &&
             student.status === "Enrolled") {
             return count + 1;
